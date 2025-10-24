@@ -78,7 +78,7 @@ def main() -> None:
     parser.add_argument(
         "--url",
         help="The URL to encode in the QR code",
-        default="https://github.com/kaw393939",
+        default="https://github.com/AbdulKhaliqAbdulAzeez",
     )
     args = parser.parse_args()
 
